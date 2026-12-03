@@ -1,5 +1,12 @@
 # Zero-Embedding Context Compiler, Javadoc Spec Graph & Native Skill Workflow
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/context-compiler-dark.png">
+    <img src="../assets/context-compiler-light.png" alt="Fabric Zero-Embedding Context Compiler" width="100%">
+  </picture>
+</p>
+
 Fabric `v2.0.1` replaces blind whole-file stuffing and fragile vector databases with a **deterministic, zero-embedding Context Compiler** built directly on a **function-level Javadoc Spec & Call/Type/Test Knowledge Graph**, paired with a **stage-aware SWE skill lifecycle** ending in default precision code review.
 
 ---

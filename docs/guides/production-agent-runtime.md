@@ -1,5 +1,12 @@
 # Production Agent Runtime Guide
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/runtime-loop-dark.png">
+    <img src="../assets/runtime-loop-light.png" alt="Fabric Guarded Episode Lifecycle and Trust Boundary" width="100%">
+  </picture>
+</p>
+
 Fabric ships a complete, first-principles autonomous software engineering
 runtime built for daily production work across any language, any model
 provider, and any Git repository.

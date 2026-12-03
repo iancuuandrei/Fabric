@@ -1,5 +1,12 @@
 # System architecture
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture-dark.png">
+    <img src="../assets/architecture-light.png" alt="Fabric System Architecture" width="100%">
+  </picture>
+</p>
+
 Fabric's Go control plane executes a coding objective through planning,
 read-only exploration, scoped implementation, native verification, independent
 review and bounded repair. Each run binds durable evidence to its repository,

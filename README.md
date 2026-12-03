@@ -1,20 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-header-dark.svg">
-  <img src="docs/assets/readme-header-light.svg" width="440" height="108" alt="Fabric">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-banner-dark.png">
+  <img src="docs/assets/hero-banner-light.png" alt="Fabric — Repository-Bound Autonomous Software Engineering Runtime" width="100%">
 </picture>
-
-**Repository-Bound Autonomous Software Engineering Runtime**
-
-*Wrap any coding model in isolated Git worktrees, a zero-embedding Context Compiler, deterministic verification gates, and a human-ready Review Packet.*
-
-[![Go 1.27+](https://img.shields.io/badge/Go-1.27%2B-00ADD8?logo=go&logoColor=white)](go.mod)
-[![Rust RI](https://img.shields.io/badge/Rust-fabric--ri-DEA584?logo=rust&logoColor=white)](crates/ri)
-[![CI](https://github.com/iancuuandrei/Fabric/actions/workflows/ci.yml/badge.svg)](https://github.com/iancuuandrei/Fabric/actions/workflows/ci.yml)
-[![Native Skills](https://img.shields.io/badge/Native%20Skills-32-2ea44f)](docs/guides/procedures.md)
-[![MCP Server](https://img.shields.io/badge/MCP-18%20Tools-0969da)](docs/guides/api-and-mcp.md)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 <p>
   <a href="#quickstart"><strong>Quickstart</strong></a> &nbsp;&middot;&nbsp;
@@ -22,7 +11,8 @@
   <a href="#choose-a-workflow"><strong>Workflows</strong></a> &nbsp;&middot;&nbsp;
   <a href="docs/guides/context-and-codegraph.md"><strong>Context Compiler</strong></a> &nbsp;&middot;&nbsp;
   <a href="docs/guides/api-and-mcp.md"><strong>Mission Control &amp; MCP</strong></a> &nbsp;&middot;&nbsp;
-  <a href="docs/README.md"><strong>Documentation</strong></a>
+  <a href="docs/README.md"><strong>Documentation</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/iancuuandrei/Fabric/actions/workflows/ci.yml"><strong>CI</strong></a>
 </p>
 
 </div>
@@ -45,12 +35,30 @@ Unconstrained chat loops with raw shell access are fast to demo and risky to mer
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.svg">
-    <img src="docs/assets/architecture-light.svg" alt="Fabric architecture: Inputs and Context Compiler, Isolated Worktree Agent Loop and Deterministic Gates, and Human-Ready Outputs" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.png">
+    <img src="docs/assets/architecture-light.png" alt="Fabric architecture: Inputs and Context Compiler, Isolated Worktree Agent Loop and Deterministic Gates, and Human-Ready Outputs" width="100%">
   </picture>
 </p>
 
 For control-flow details, trust boundaries, and package ownership, see [`docs/architecture/system.md`](docs/architecture/system.md) and [`docs/security/trust-boundary.md`](docs/security/trust-boundary.md).
+
+---
+
+## How the Context Compiler & Guarded Loop Work
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/context-compiler-dark.png">
+    <img src="docs/assets/context-compiler-light.png" alt="Fabric Zero-Embedding Context Compiler: 5 deterministic signals fused with RRF into L3-to-L0 token tiers" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/runtime-loop-dark.png">
+    <img src="docs/assets/runtime-loop-light.png" alt="Fabric Guarded Episode Lifecycle and Trust Boundary" width="100%">
+  </picture>
+</p>
 
 ---
 

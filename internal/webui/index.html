@@ -4,40 +4,42 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Fabric — Mission Control</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%23111214'/%3E%3Cg transform='rotate(-45 60 60)'%3E%3Crect x='35' y='15' width='16' height='15' rx='4.5' fill='%23F4F4F0'/%3E%3Crect x='35' y='56' width='16' height='49' rx='4.5' fill='%23F4F4F0'/%3E%3Crect x='69' y='15' width='16' height='49' rx='4.5' fill='%23B4B8C2'/%3E%3Crect x='69' y='90' width='16' height='15' rx='4.5' fill='%23B4B8C2'/%3E%3Crect x='15' y='35' width='49' height='16' rx='4.5' fill='%23F97316'/%3E%3Crect x='90' y='35' width='15' height='16' rx='4.5' fill='%23F97316'/%3E%3Crect x='15' y='69' width='15' height='16' rx='4.5' fill='%232DD4BF'/%3E%3Crect x='56' y='69' width='49' height='16' rx='4.5' fill='%232DD4BF'/%3E%3C/g%3E%3C/svg%3E" />
 <style>
   :root {
-    --bg: #0b0e14;
-    --panel: #111622;
-    --panel-2: #161d2e;
-    --border: #232d45;
-    --text: #e6edf7;
-    --muted: #8b9bb4;
-    --accent: #6366f1;
-    --accent-hi: #818cf8;
+    --bg: #111214;
+    --panel: #17191d;
+    --panel-2: #1d2026;
+    --border: #2a2e38;
+    --text: #f4f4f0;
+    --muted: #8e93a0;
+    --accent: #f97316;
+    --accent-hi: #fb923c;
     --green: #22c55e;
     --amber: #f59e0b;
     --red: #ef4444;
-    --cyan: #06b6d4;
+    --cyan: #2dd4bf;
     --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 14px; line-height: 1.45; }
-  button { font-family: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); border-radius: 7px; padding: 7px 12px; font-size: 13px; transition: all .15s; }
-  button:hover { border-color: var(--accent-hi); background: #1d263d; }
-  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
-  button.primary:hover { background: var(--accent-hi); }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 14px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+  button { font-family: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); border-radius: 7px; padding: 7px 12px; font-size: 13px; transition: border-color .16s ease-out, background-color .16s ease-out; }
+  button:hover { border-color: var(--accent-hi); background: #262a33; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #111214; font-weight: 700; }
+  button.primary:hover { background: var(--accent-hi); border-color: var(--accent-hi); }
   button.danger { border-color: rgba(239,68,68,.5); color: #fca5a5; }
   button.danger:hover { background: rgba(239,68,68,.15); border-color: var(--red); }
   button.success { background: rgba(34,197,94,.16); border-color: rgba(34,197,94,.5); color: #86efac; font-weight: 600; }
   button.success:hover { background: rgba(34,197,94,.26); }
-  input, textarea, select { width: 100%; background: #0c1018; border: 1px solid var(--border); color: var(--text); border-radius: 7px; padding: 8px 10px; font-family: inherit; font-size: 13px; }
+  input, textarea, select { width: 100%; background: #0d0e11; border: 1px solid var(--border); color: var(--text); border-radius: 7px; padding: 8px 10px; font-family: inherit; font-size: 13px; }
   input:focus, textarea:focus, select:focus { outline: none; border-color: var(--accent-hi); }
   code, pre { font-family: var(--mono); }
 
   header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 22px; background: var(--panel); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 20; flex-wrap: wrap; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -.01em; }
-  .logo { width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(135deg, #6366f1, #06b6d4); display: grid; place-items: center; font-family: var(--mono); font-size: 13px; font-weight: 800; color: #fff; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -.015em; }
+  .logo { width: 28px; height: 28px; border-radius: 7px; background: #1d2026; border: 1px solid var(--border); display: grid; place-items: center; flex-shrink: 0; }
+  .logo svg { width: 20px; height: 20px; display: block; }
   .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--border); background: var(--panel-2); }
   .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
   .dot.ok { background: var(--green); box-shadow: 0 0 8px var(--green); }
@@ -65,15 +67,15 @@
   .card-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 6px; }
   .id-tag { font-family: var(--mono); font-size: 11px; color: var(--cyan); }
   .kind-badge { font-size: 10px; text-transform: uppercase; padding: 2px 6px; border-radius: 5px; font-weight: 700; border: 1px solid var(--border); }
-  .kind-agent { background: rgba(99,102,241,.18); color: #a5b4fc; border-color: rgba(99,102,241,.4); }
-  .kind-classic { background: rgba(6,182,212,.14); color: #67e8f9; border-color: rgba(6,182,212,.35); }
+  .kind-agent { background: rgba(249,115,22,.16); color: #fdba74; border-color: rgba(249,115,22,.38); }
+  .kind-classic { background: rgba(45,212,191,.14); color: #99f6e4; border-color: rgba(45,212,191,.35); }
   .card-title { font-weight: 600; font-size: 13px; color: var(--text); margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .card-meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--muted); font-family: var(--mono); }
   .status-chip { padding: 1px 6px; border-radius: 4px; font-weight: 700; font-size: 10px; }
   .st-ready { background: rgba(34,197,94,.16); color: #86efac; }
   .st-warn { background: rgba(245,158,11,.16); color: #fcd34d; }
   .st-err { background: rgba(239,68,68,.16); color: #fca5a5; }
-  .st-run { background: rgba(99,102,241,.22); color: #c7d2fe; }
+  .st-run { background: rgba(249,115,22,.20); color: #fed7aa; }
 
   .drawer-backdrop { position: fixed; inset: 0; background: rgba(4,6,11,.7); z-index: 40; display: none; justify-content: flex-end; }
   .drawer-backdrop.open { display: flex; }
@@ -122,7 +124,20 @@
 <body id="app">
 <header>
   <div class="brand">
-    <div class="logo">F</div>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="rotate(-45 60 60)">
+          <rect x="35" y="15" width="16" height="15" rx="4.5" fill="#F4F4F0"/>
+          <rect x="35" y="56" width="16" height="49" rx="4.5" fill="#F4F4F0"/>
+          <rect x="69" y="15" width="16" height="49" rx="4.5" fill="#B4B8C2"/>
+          <rect x="69" y="90" width="16" height="15" rx="4.5" fill="#B4B8C2"/>
+          <rect x="15" y="35" width="49" height="16" rx="4.5" fill="#F97316"/>
+          <rect x="90" y="35" width="15" height="16" rx="4.5" fill="#F97316"/>
+          <rect x="15" y="69" width="15" height="16" rx="4.5" fill="#2DD4BF"/>
+          <rect x="56" y="69" width="49" height="16" rx="4.5" fill="#2DD4BF"/>
+        </g>
+      </svg>
+    </div>
     <div>Fabric <span style="color:var(--muted);font-weight:500;">Mission Control</span></div>
     <span id="doctorPill" class="pill" title="Click to inspect Fabric Doctor" style="cursor:pointer;"><span class="dot" id="doctorDot"></span><span id="doctorText">checking...</span></span>
   </div>

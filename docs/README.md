@@ -25,8 +25,8 @@ Task-oriented navigation, repository ownership map, and architecture index for *
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-    <img src="assets/architecture-light.svg" alt="Fabric System Architecture" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.png">
+    <img src="assets/architecture-light.png" alt="Fabric System Architecture" width="100%">
   </picture>
 </p>
 

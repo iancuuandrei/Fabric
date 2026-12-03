@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" style="display:inline-block;vertical-align:middle;flex-shrink:0;" role="img" aria-label="Fabric">
+  <g transform="rotate(-45 60 60)">
+    <rect x="35" y="15" width="16" height="15" rx="4.5" fill="#F4F4F0"/>
+    <rect x="35" y="56" width="16" height="49" rx="4.5" fill="#F4F4F0"/>
+    <rect x="69" y="15" width="16" height="49" rx="4.5" fill="#B4B8C2"/>
+    <rect x="69" y="90" width="16" height="15" rx="4.5" fill="#B4B8C2"/>
+    <rect x="15" y="35" width="49" height="16" rx="4.5" fill="#F97316"/>
+    <rect x="90" y="35" width="15" height="16" rx="4.5" fill="#F97316"/>
+    <rect x="15" y="69" width="15" height="16" rx="4.5" fill="#2DD4BF"/>
+    <rect x="56" y="69" width="49" height="16" rx="4.5" fill="#2DD4BF"/>
+  </g>
+</svg>
